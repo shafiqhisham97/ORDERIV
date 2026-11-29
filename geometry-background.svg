@@ -7,4 +7,7 @@
   <path d="M143 103 L415 330 M363 100 L102 332 M77 218 L435 211 M192 410 L254 62 M342 409 L254 62" stroke-width=".75" opacity=".48"/>
   <path d="M77 218 Q256 -12 435 211 Q354 398 192 410 Q87 360 77 218 M143 103 Q390 72 415 330 Q196 403 102 332 Q70 190 143 103 M363 100 Q136 60 102 332" stroke-width=".65" opacity=".28"/>
  </g>
+ <g fill="#dec18d" font-family="Georgia, serif" font-size="17" font-style="italic" text-anchor="middle" opacity=".9">
+ <text x="254" y="48">9</text><text x="370" y="89">1</text><text x="452" y="216">2</text><text x="429" y="346">3</text><text x="349" y="431">4</text><text x="186" y="432">5</text><text x="87" y="347">6</text><text x="61" y="224">7</text><text x="129" y="96">8</text>
+ </g>
 </svg>
