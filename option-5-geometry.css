@@ -30,3 +30,8 @@
 .orbit-section .orbit:before{display:block;position:absolute;inset:0;width:auto;height:auto;transform:none;border:0;border-radius:0;background:url('geometry-gold.png') center/contain no-repeat;filter:none;mix-blend-mode:screen;opacity:.85;animation:none;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 86%,transparent 91%);mask-image:linear-gradient(to bottom,#000 0%,#000 86%,transparent 91%)}
 .orbit-section .story{width:min(850px,100%);margin:0 auto;padding-top:0}
 @media(max-width:700px){.framework.section{padding-bottom:25px}.orbit-section{padding-top:0;padding-bottom:65px}.orbit-section .orbit{width:min(340px,100%);max-width:340px;margin:0 auto -28px}.orbit-section .story{width:100%;padding-top:0}}
+/* Bring the diagram closer to the 3/6/9 introduction. */
+.framework.section{padding-bottom:0}
+.orbit-section{padding-top:0}
+.orbit-section .orbit{margin-top:-28px}
+@media(max-width:700px){.framework.section{padding-bottom:0}.orbit-section{padding-top:0}.orbit-section .orbit{margin-top:-34px}}
