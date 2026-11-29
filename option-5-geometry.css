@@ -36,3 +36,4 @@
 .orbit-section .orbit{margin-top:-28px}
 @media(max-width:700px){.framework.section{padding-bottom:0}.orbit-section{padding-top:0}.orbit-section .orbit{margin-top:-34px}}
 @media(max-width:700px){.orbit-section .orbit{width:100vw;max-width:none;margin-left:50%;transform:translateX(-50%);margin-bottom:-76px}.orbit-section .story{position:relative;z-index:2}}
+@media(max-width:700px){.orbit-section .orbit{margin-bottom:-112px}}
