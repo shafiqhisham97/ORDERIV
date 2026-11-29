@@ -1,0 +1,10 @@
+/* A quiet visual thread across the whole experience. */
+.intro,.framework,.orbit-section,.cta{position:relative;isolation:isolate;overflow:hidden}
+.intro:before,.framework:before,.orbit-section:before,.cta:before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none}
+.intro:before{background:radial-gradient(ellipse at 20% 55%,transparent 0%,#09090880 65%),url('summit-particles.jpg') center/cover no-repeat;opacity:.2;mask-image:linear-gradient(transparent,#000 25%,#000 75%,transparent)}
+.framework:before{background:linear-gradient(90deg,#090908cc,#09090877),url('summit-particles.jpg') center 54%/cover no-repeat;opacity:.26;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
+.orbit-section:before{background:radial-gradient(circle at 25% 50%,#b79a6725,transparent 36%),repeating-radial-gradient(circle at 25% 50%,transparent 0 22px,#d2ba9020 23px 24px,transparent 25px 42px);opacity:.55;mask-image:linear-gradient(90deg,#000,transparent 85%)}
+.cta:before{background:linear-gradient(0deg,#09090844,#090908cc),url('summit-particles.jpg') center 64%/cover no-repeat;opacity:.24;mask-image:linear-gradient(transparent,#000 45%,#000)}
+.intro>*,.framework>.wrap,.orbit-section>*,.cta>*{position:relative;z-index:1}
+.band{background:radial-gradient(ellipse at center,#af8c5715,transparent 68%)}
+@media(max-width:700px){.intro:before{background-position:55% center;opacity:.18}.framework:before{background-position:58% center;opacity:.19}.orbit-section:before{opacity:.38}.cta:before{opacity:.2}}
