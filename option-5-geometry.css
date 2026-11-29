@@ -20,3 +20,6 @@
 /* Suppress the photographed paper so the original lines sit on black. */
 .orbit-section:before{filter:grayscale(1) brightness(.65) contrast(4) sepia(.8);opacity:.75}
 @media(max-width:700px){.orbit-section{padding-top:18px}.orbit-section:before{top:-20px;opacity:.7}.orbit-section .story{padding-top:165px}}
+/* Keep the supplied drawing and its fine lines; hide only the bottom caption. */
+.orbit-section:before{background-image:url('geometry-gold.png');filter:none;mix-blend-mode:screen;opacity:.68;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 86%,transparent 91%),linear-gradient(to right,transparent 0%,#000 3%,#000 95%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 86%,transparent 91%),linear-gradient(to right,transparent 0%,#000 3%,#000 95%,transparent 100%)}
+@media(max-width:700px){.orbit-section:before{opacity:.6;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 86%,transparent 91%),linear-gradient(to right,transparent 0%,#000 3%,#000 95%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 86%,transparent 91%),linear-gradient(to right,transparent 0%,#000 3%,#000 95%,transparent 100%)}}
