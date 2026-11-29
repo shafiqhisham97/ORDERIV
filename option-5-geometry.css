@@ -1,0 +1,1 @@
+.orbit{background:url('geometry-369.svg') center/contain no-repeat}.orbit:before,.orbit:after,.orbit .sphere{display:none}.orbit{animation:geometry-reveal 1.1s ease-out both}@keyframes geometry-reveal{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}@media(prefers-reduced-motion:reduce){.orbit{animation:none}}
