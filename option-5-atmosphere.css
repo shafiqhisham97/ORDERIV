@@ -7,4 +7,6 @@
 .cta:before{background:linear-gradient(0deg,#09090844,#090908cc),url('summit-particles.jpg') center 64%/cover no-repeat;opacity:.24;mask-image:linear-gradient(transparent,#000 45%,#000)}
 .intro>*,.framework>.wrap,.orbit-section>*,.cta>*{position:relative;z-index:1}
 .band{background:radial-gradient(ellipse at center,#af8c5715,transparent 68%)}
+.framework:after{content:'';position:absolute;inset:20% 0 0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#11110f 0%,transparent 23%,#09090855 70%,#090908 100%),url('mentors-shadow.jpg') center 42%/cover no-repeat;opacity:.24;mask-image:linear-gradient(transparent,#000 22%,#000 75%,transparent)}
 @media(max-width:700px){.intro:before{background-position:55% center;opacity:.18}.framework:before{background-position:58% center;opacity:.19}.orbit-section:before{opacity:.38}.cta:before{opacity:.2}}
+@media(max-width:700px){.framework:after{inset:18% 0 0;background-size:auto 100%;background-position:center;opacity:.16}}
